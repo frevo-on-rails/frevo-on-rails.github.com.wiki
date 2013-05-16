@@ -1,0 +1,1 @@
+Welcome to the frevo-on-rails.github.com wiki!
