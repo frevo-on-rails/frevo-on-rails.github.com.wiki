@@ -1,6 +1,6 @@
 # Escreva no blog do FrevoOnRails
 
-Essa Wiki page é para te dar instruções de como escrever um artigo e submetê-lo para postagem no blog do FrevoOnRails. Qualquer pessoa pode escrever um artigo pro blog cujo conteúdo seja Ruby ou Rails ou informativo sobre o grupo, como encontros ou drinkups.
+Essa Wiki page é para te dar instruções de como escrever um artigo e submetê-lo para postagem no blog do FrevoOnRails. Qualquer pessoa pode escrever um artigo pro blog cujo conteúdo seja Ruby ou Rails ou informativo sobre o grupo, como encontros ou _drinkups_.
 
 ## Escrevendo um artigo
 
@@ -38,6 +38,18 @@ categories: posts
 * `date` - Data de publicação do artigo
 * `author` - Seu nome
 * `categories` - A categoria à qual o artigo pertence. Sempre use `posts`
+
+## Exemplos de Código
+
+Sendo esse um blog (principalmente) sobre desenvolvimento de Software, em algum momento você deve querer por exemplos de código no seu artigo, para fazê-lo, você deve usar a sintaxe do Pygments
+
+Um bloco de código é escrito com três aspas inversas seguido do nome da linguagem do código. Exemplo:
+
+\```ruby
+
+puts "Olá mundo"
+
+\```
 
 ## Submetendo seu artigo
 
