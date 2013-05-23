@@ -1,4 +1,3 @@
-# Empresas usando Ruby e Rails em Pernambuco
 
 * Eventick http://www.eventick.com.br/
 * Ubee http://www.ubee.in/
