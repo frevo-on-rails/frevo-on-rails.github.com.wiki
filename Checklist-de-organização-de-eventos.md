@@ -1,3 +1,7 @@
+### Formato
+
+Os eventos do Frevo geralmente têm um formato que mistura conteúdo com meetup. Geralmente existem 2 ou 3 palestras de 25 minutos (com 5 minutos para perguntas) seguido de 1 a 2 horas de confraternização após o evento.
+
 ### Local  e Curadoria
 
 - [ ] Criar [post](https://github.com/frevo-on-rails/frevo-on-rails.github.com) com o local, horário, data e empresa host
