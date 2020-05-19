@@ -1,5 +1,5 @@
 * Eventick http://www.eventick.com.br/
-* Ubee http://www.ubee.in/
+* InLoco https://www.inloco.com.br/
 * Guava http://guava.com.br/
 * Say2Me http://www.say2me.com.br/
 * Barganhou.la http://www.barganhou.la/
