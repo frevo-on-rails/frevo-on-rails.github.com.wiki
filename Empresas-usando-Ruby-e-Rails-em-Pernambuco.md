@@ -6,3 +6,4 @@
 * Redu http://www.redu.com.br/
 * Bemind Tecnologia http://bemind.com.br/br/
 * L.A Informática http://www.lainformatica.com.br/
+* Interage Agile Software House http://www.interage.in/
